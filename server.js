@@ -10,9 +10,15 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, "public")));
 
-const DB_FOLDER = path.join(__dirname, "databases");
+const SEED_FOLDER = path.join(__dirname, "databases");
+// On Railway, data lives on the volume so it survives redeploys.
+const DB_FOLDER = process.env.RAILWAY_VOLUME_MOUNT_PATH || SEED_FOLDER;
 if (!fs.existsSync(DB_FOLDER)) {
   fs.mkdirSync(DB_FOLDER);
+}
+// Copy the starting files from the repo, never overwriting saved data.
+if (DB_FOLDER !== SEED_FOLDER && fs.existsSync(SEED_FOLDER)) {
+  fs.cpSync(SEED_FOLDER, DB_FOLDER, { recursive: true, force: false });
 }
 const PDF_FOLDER = path.join(DB_FOLDER, "accepted_pdfs");
 if (!fs.existsSync(PDF_FOLDER)) {
