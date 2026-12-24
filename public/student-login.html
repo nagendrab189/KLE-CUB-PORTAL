@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sign In - KLE TECH CLUBS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<header class="header">
+    <h1>KLE TECH CLUBS - SIGN IN</h1>
+    <p class="subtitle">KLE Technological University</p>
+    <div class="top-bar">
+        <span id="user-greeting">Not signed in</span>
+        <a href="front.html" class="nav-btn">Back to Home</a>
+        <button type="button" id="logout-btn" class="nav-btn" style="display: none;">Logout</button>
+    </div>
+</header>
+<hr>
+<main class="container">
+    <section class="module-card">
+        <h2>Student Google Sign In</h2>
+        <p>Sign in with your official <strong>@kletech.ac.in</strong> Google account.</p>
+        <form id="student-signin-form" class="simple-form">
+            <input type="text" id="usnInput" placeholder="Your University USN (e.g. 01FE24BCS045)">
+            <button type="submit" class="action-btn">Continue with Google (@kletech.ac.in)</button>
+        </form>
+    </section>
+    <div id="statusMsg" class="status-box" aria-live="polite">
+        Enter your USN (optional) and sign in with Google above.
+    </div>
+</main>
+<hr>
+<footer>
+    <p>
+        KLE TECH STUDENT CLUBS<br>
+        KLE Technological University
+    </p>
+</footer>
+<script src="student-login.js"></script>
+</body>
+</html>

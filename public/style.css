@@ -1,0 +1,309 @@
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3ece2;
+    color: #332920;
+    line-height: 1.6;
+    padding: 30px 16px;
+}
+/* Divider Line */
+hr {
+    max-width: 850px;
+    margin: 20px auto;
+    border: none;
+    border-top: 1px solid #d6c8b8;
+}
+/* Header */
+.header {
+    max-width: 850px;
+    margin: 0 auto 30px auto;
+    text-align: center;
+    background-color: #fffaf5;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dfd3c3;
+}
+/* Main Heading */
+.header h1 {
+    font-size: 28px;
+    color: #8b1e24;
+    margin-bottom: 8px;
+}
+/* Subtitle */
+.subtitle {
+    font-size: 15px;
+    color: #6e5846;
+    margin-bottom: 15px;
+}
+/* Top Navigation Bar */
+.top-bar {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+/* Navigation Button */
+.nav-btn {
+    background-color: #9e2a2b;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Navigation Button Hover and Active */
+.nav-btn:hover {
+    background-color: #701618;
+}
+.nav-btn.active {
+    background-color: #332920;
+}
+/* Main Container */
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+/* Module Cards */
+.module-card {
+    background-color: #fffaf5;
+    width: 100%;
+    max-width: 650px;
+    padding: 25px;
+    margin: 0 auto;
+    border-radius: 12px;
+    border: 1px solid #dfd3c3;
+    box-shadow: 0 4px 10px rgba(80, 55, 30, 0.12);
+    text-align: center;
+}
+/* Module Headings */
+.module-card h2 {
+    font-size: 22px;
+    color: #8b1e24;
+    margin-bottom: 12px;
+}
+/* Module Paragraphs */
+.module-card p {
+    font-size: 15px;
+    color: #4b4034;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+/* Action Button */
+.action-btn {
+    background-color: #9e2a2b;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Button Hover */
+.action-btn:hover {
+    background-color: #701618;
+}
+/* Workspace and Status Boxes */
+.workspace-box,
+.status-box {
+    background-color: #fffaf5;
+    color: #332920;
+    width: 100%;
+    max-width: 650px;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 12px;
+    border: 1px solid #dfd3c3;
+    box-shadow: 0 4px 10px rgba(80, 55, 30, 0.12);
+    text-align: center;
+    font-size: 15px;
+}
+/* Workspace Heading */
+.workspace-box h3 {
+    color: #8b1e24;
+    margin-bottom: 15px;
+}
+/* Form */
+.simple-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 15px auto;
+    max-width: 400px;
+}
+/* Form Labels */
+.simple-form label {
+    align-self: flex-start;
+    font-size: 13px;
+    font-weight: bold;
+    color: #5c4938;
+}
+/* Form Input Fields */
+.simple-form input,
+.simple-form select,
+.simple-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbb89e;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+/* Input Focus */
+.simple-form input:focus,
+.simple-form select:focus,
+.simple-form textarea:focus {
+    outline: none;
+    border: 2px solid #9e2a2b;
+}
+.simple-form input[type="color"] {
+    height: 40px;
+    padding: 3px;
+}
+/* Item List */
+.item-list {
+    margin: 12px auto;
+    padding-left: 20px;
+    display: inline-block;
+    text-align: left;
+}
+/* List Items */
+.item-list li {
+    margin-bottom: 8px;
+}
+/* Status Badges */
+.badge-tag {
+    display: inline-block;
+    background-color: #fde8e8;
+    color: #8b1e24;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.status-ok {
+    display: inline-block;
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.status-wait {
+    display: inline-block;
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+/* Data Table */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    text-align: left;
+}
+.data-table th,
+.data-table td {
+    border: 1px solid #dfd3c3;
+    padding: 8px 10px;
+    font-size: 13px;
+}
+.data-table th {
+    background-color: #f3ece2;
+    color: #332920;
+}
+/* Messages */
+.msg-err {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+.msg-ok {
+    background-color: #f0fdf4;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+/* Popup Modal */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    padding: 20px;
+}
+.popup-box {
+    position: relative;
+    margin: 80px auto;
+    max-width: 450px;
+}
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #e2d5c5;
+    color: #332920;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Footer */
+footer {
+    max-width: 850px;
+    margin: 30px auto 0 auto;
+    padding: 18px;
+    background-color: #701618;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+    .header h1 {
+        font-size: 23px;
+    }
+    .module-card {
+        padding: 20px 15px;
+    }
+    .module-card h2 {
+        font-size: 19px;
+    }
+    .top-bar {
+        flex-direction: column;
+    }
+}

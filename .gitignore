@@ -1,1 +1,5 @@
 node_modules/
+kle-clubs-portal.zip
+.venv/
+__pycache__/
+screenshots/

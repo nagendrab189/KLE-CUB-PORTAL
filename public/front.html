@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>KLE TECH STUDENT CLUBS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+<header class="header">
+    <h1>KLE TECH STUDENT CLUBS</h1>
+    <p class="subtitle">KLE Technological University</p>
+    <div class="top-bar">
+        <span id="user-greeting">Not signed in</span>
+        <a href="#clubs" class="nav-btn">All 16 Clubs</a>
+        <a href="#events" class="nav-btn">Upcoming Events</a>
+        <a href="dashboard.html" class="nav-btn">Club Head Portal</a>
+        <button type="button" id="auth-link" class="nav-btn">Student Sign In</button>
+        <button type="button" id="logout-btn" class="nav-btn" style="display: none;">Logout</button>
+    </div>
+</header>
+<hr>
+<main class="container">
+    <section class="module-card" id="clubs">
+        <h2>Official Student Clubs (16)</h2>
+        <p>
+            Explore all 16 official Cultural, Technical, Academic, Media, and Defence clubs.
+            View offline test procedures, upcoming campus events, and apply with your @kletech.ac.in account.
+        </p>
+        <div class="top-bar">
+            <button type="button" class="nav-btn filter-btn active" data-category="ALL">All Clubs (16)</button>
+            <button type="button" class="nav-btn filter-btn" data-category="Cultural Clubs">Cultural</button>
+            <button type="button" class="nav-btn filter-btn" data-category="Technical Clubs">Technical</button>
+            <button type="button" class="nav-btn filter-btn" data-category="Academic Clubs">Academic</button>
+            <button type="button" class="nav-btn filter-btn" data-category="Media & Communication">Media</button>
+            <button type="button" class="nav-btn filter-btn" data-category="Defence & National Service">Defence</button>
+        </div>
+    </section>
+
+    <div id="clubsGrid" class="container"></div>
+
+    <section id="events" class="workspace-box" aria-live="polite">
+        <h3>Upcoming Club Events</h3>
+        <div id="eventsGrid">Loading upcoming events...</div>
+    </section>
+
+    <section id="loginPopup" class="popup">
+        <div class="workspace-box popup-box">
+            <button type="button" id="close-login-btn" class="close-btn">x</button>
+            <h3>Student Google Sign In</h3>
+            <p>Sign in with your official <strong>@kletech.ac.in</strong> Google account.</p>
+            <form id="student-login-form" class="simple-form">
+                <input type="text" id="usnInput" placeholder="Your University USN (e.g. 01FE25BCS252)">
+                <button type="submit" class="action-btn">Continue with Google (@kletech.ac.in)</button>
+            </form>
+            <p id="loginMsg"></p>
+        </div>
+    </section>
+</main>
+<hr>
+<footer>
+    <p>
+        KLE TECH STUDENT CLUBS<br>
+        KLE Technological University
+    </p>
+</footer>
+<script src="front.js"></script>
+</body>
+</html>

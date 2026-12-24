@@ -1,0 +1,338 @@
+{
+  "Dance Club": {
+    "category": "Cultural Clubs",
+    "tagline": "Express rhythm, grace, and high-energy choreography on every campus stage.",
+    "theme_primary": "#be185d",
+    "theme_secondary": "#f43f5e",
+    "theme_bg": "#fff1f2",
+    "banner_img": "images/dance.png",
+    "about": "The KLE Tech Dance Club brings together classical, contemporary, hip-hop, and folk dancers. Members train in studio sessions, choreograph flagship routines for campus fests, and represent the university at national cultural competitions.",
+    "offline_test_info": "2-minute solo or duo live audition in front of the Dance Club core panel at the Student Activity Center.",
+    "advantages": [
+      "Perform at flagship university fests and inter-college cultural competitions",
+      "Weekly choreography workshops led by senior dancers and guest artists",
+      "Access to dedicated practice studio slots and stage production equipment"
+    ],
+    "benefits": [
+      "Official KLE Tech Cultural Certificate and extra-curricular credit points",
+      "Priority travel and registration sponsorship for national dance fests",
+      "Build stage confidence, teamwork, and fitness alongside passionate performers"
+    ],
+    "registration_link": ""
+  },
+  "Music Club": {
+    "category": "Cultural Clubs",
+    "tagline": "Where vocalists, instrumentalists, and bands create unforgettable campus anthems.",
+    "theme_primary": "#7c3aed",
+    "theme_secondary": "#a855f7",
+    "theme_bg": "#f5f3ff",
+    "banner_img": "images/music.png",
+    "about": "From classical ragas and acoustic unplugged nights to battle-of-the-bands rock shows, the Music Club is the heartbeat of campus live entertainment.",
+    "offline_test_info": "Live vocal or instrumental audition (bring your own instrument or backing track) evaluated on pitch, rhythm, and stage presence.",
+    "advantages": [
+      "Jam sessions in the university music room with full band gear and PA setup",
+      "Headline campus concerts, open-air acoustic nights, and cultural fests",
+      "Collaborate with songwriters, sound engineers, and fellow musicians"
+    ],
+    "benefits": [
+      "Hands-on experience with live audio mixing, recording, and stage setup",
+      "Official representation in national Battle of Bands and solo vocal events",
+      "Lifetime network of campus musicians and alumni performers"
+    ],
+    "registration_link": "https://web.whatsapp.com/"
+  },
+  "Drama Club": {
+    "category": "Cultural Clubs",
+    "tagline": "Command the stage through powerful theatre, street plays, and storytelling.",
+    "theme_primary": "#b45309",
+    "theme_secondary": "#f59e0b",
+    "theme_bg": "#fffbeb",
+    "banner_img": "images/drama.png",
+    "about": "The Drama Club produces thought-provoking Nukkad Natak (street plays), full-length stage dramas, mime acts, and scriptwriting workshops across campus.",
+    "offline_test_info": "On-spot monologue delivery and improvisation round conducted by the Drama Club directors.",
+    "advantages": [
+      "Master voice modulation, method acting, scriptwriting, and stage direction",
+      "Lead high-impact Nukkad Natak performances across Karnataka",
+      "Work behind the scenes on stage lighting, props, and sound cues"
+    ],
+    "benefits": [
+      "Overcome public speaking fear and develop commanding communication skills",
+      "Earn cultural recognition certificates and fest awards",
+      "Be part of a tight-knit creative family on campus"
+    ],
+    "registration_link": ""
+  },
+  "Wordsworth (Literary Club)": {
+    "category": "Cultural Clubs",
+    "tagline": "Sharpen your wit through debates, poetry slams, quizzes, and creative writing.",
+    "theme_primary": "#0f766e",
+    "theme_secondary": "#14b8a6",
+    "theme_bg": "#f0fdfa",
+    "banner_img": "images/wordsworth.png",
+    "about": "Wordsworth is KLE Technological University's premier literary society for debaters, writers, poets, quiz enthusiasts, and public speakers.",
+    "offline_test_info": "Written creative/analytical round followed by a short extempore or parliamentary debate round.",
+    "advantages": [
+      "Host and compete in Parliamentary Debates, MUNs, and campus Quiz Leagues",
+      "Publish original stories, essays, and poetry in university magazines",
+      "Weekly word games, book discussions, and slam poetry circles"
+    ],
+    "benefits": [
+      "Directly boosts placement interview articulation and group discussion skills",
+      "Mentorship from senior debaters and national quiz finalists",
+      "Official literary organization certificates for your resume"
+    ],
+    "registration_link": ""
+  },
+  "Kannada Balaga": {
+    "category": "Cultural Clubs",
+    "tagline": "Celebrating the rich heritage of Kannada language, literature, and folk arts.",
+    "theme_primary": "#dc2626",
+    "theme_secondary": "#eab308",
+    "theme_bg": "#fefce8",
+    "banner_img": "images/kannada-balaga.png",
+    "about": "Kannada Balaga leads the grand Kannada Rajyotsava celebrations, folk arts showcases, Janapada songs, and literary events that unite the entire university.",
+    "offline_test_info": "Offline interaction and cultural/literary screening conducted by the Kannada Balaga core committee.",
+    "advantages": [
+      "Organize the biggest campus festival—Kannada Rajyotsava",
+      "Promote folk dance (Dollu Kunitha, Veeragase), literature, and theatre",
+      "Engage with renowned Kannada writers, artists, and cultural icons"
+    ],
+    "benefits": [
+      "Develop large-scale event management and leadership experience",
+      "Cultural service recognition from the university administration",
+      "Connect deeply with regional roots and vibrant student traditions"
+    ],
+    "registration_link": ""
+  },
+  "IEEE": {
+    "category": "Technical Clubs",
+    "tagline": "Advancing technology for humanity through global research and innovation.",
+    "theme_primary": "#0284c7",
+    "theme_secondary": "#38bdf8",
+    "theme_bg": "#f0f9ff",
+    "banner_img": "images/ieee.png",
+    "about": "The IEEE Student Branch at KLE Tech connects students to the world's largest technical professional organization through research papers, flagship symposiums, and hardware/software sprints.",
+    "offline_test_info": "Offline technical aptitude test covering fundamentals of electronics, logic, and coding followed by a technical interview.",
+    "advantages": [
+      "Publish research papers in IEEE Xplore and attend international conferences",
+      "Access specialized SIGs in Robotics, ComSoc, WIE, and Computer Society",
+      "Hands-on technical workshops, circuit designathons, and industry talks"
+    ],
+    "benefits": [
+      "Globally recognized IEEE student leadership credentials on your CV",
+      "Direct mentorship from faculty researchers and industry professionals",
+      "Networking with IEEE student branches across India and abroad"
+    ],
+    "registration_link": ""
+  },
+  "IUCEE": {
+    "category": "Technical Clubs",
+    "tagline": "Global engineering education, interdisciplinary projects, and sustainability.",
+    "theme_primary": "#059669",
+    "theme_secondary": "#34d399",
+    "theme_bg": "#ecfdf5",
+    "banner_img": "images/iucee.png",
+    "about": "The IUCEE Student Chapter empowers engineering students to solve real-world community and industry problems through global collaboration and design thinking.",
+    "offline_test_info": "Problem-solving case study written test and personal interview with the chapter leads.",
+    "advantages": [
+      "Participate in Annual Student Forums (IASF) and global webinars",
+      "Build interdisciplinary engineering prototypes for social impact",
+      "Collaborate with international universities and faculty mentors"
+    ],
+    "benefits": [
+      "Strong project portfolio for higher studies and core placements",
+      "Leadership roles in organizing national-level engineering conclaves",
+      "Certificate of recognition from the IUCEE consortium"
+    ],
+    "registration_link": ""
+  },
+  "Code Club": {
+    "category": "Technical Clubs",
+    "tagline": "Master competitive programming, full-stack development, and 24-hour hackathons.",
+    "theme_primary": "#444446",
+    "theme_secondary": "#82f8ea",
+    "theme_bg": "#f0fff7",
+    "banner_img": "KLE-Tech-University-Logo.jpg",
+    "about": "Code Club is the hub for algorithmic problem solvers, open-source contributors, and hackathon builders at KLE Tech.",
+    "offline_test_info": "Offline DSA & logic coding test (pen-and-paper + lab round) followed by a technical interview.",
+    "advantages": [
+      "Weekly Data Structures, Algorithms, and CP contests (ICPC prep)",
+      "Build real production web/mobile apps and lead overnight Hack Nights",
+      "Peer code reviews, Git/GitHub bootcamps, and system design sessions"
+    ],
+    "benefits": [
+      "Crack top tier product-based software engineering placements",
+      "Form elite teams for Smart India Hackathon (SIH) and global bounties",
+      "Mentorship from alumni working at top tech companies"
+    ],
+    "registration_link": "http://localhost:3000/front.html"
+  },
+  "Data Science": {
+    "category": "Technical & Academic",
+    "tagline": "Turn raw data into intelligent AI, Machine Learning, and Deep Learning models.",
+    "theme_primary": "#0891b2",
+    "theme_secondary": "#22d3ee",
+    "theme_bg": "#ecfeff",
+    "banner_img": "images/data-science.png",
+    "about": "The Data Science Club explores applied Artificial Intelligence, LLMs, computer vision, statistical modeling, and Kaggle competitions.",
+    "offline_test_info": "Offline test on Python, linear algebra, probability, and ML basics followed by a project discussion.",
+    "advantages": [
+      "Hands-on bootcamps in Python, Pandas, PyTorch, and Generative AI",
+      "Compete in internal and global Kaggle datathons as a team",
+      "Work on real research datasets with department faculty"
+    ],
+    "benefits": [
+      "Build a standout GitHub portfolio of end-to-end AI/ML projects",
+      "Preparation for Data Scientist and AI Engineer placement roles",
+      "Co-author research papers in AI conferences"
+    ],
+    "registration_link": ""
+  },
+  "Aerokle": {
+    "category": "Technical Clubs",
+    "tagline": "Design, build, and fly RC aircraft, autonomous UAVs, and multi-rotor drones.",
+    "theme_primary": "#1d4ed8",
+    "theme_secondary": "#60a5fa",
+    "theme_bg": "#eff6ff",
+    "banner_img": "images/aerokle.png",
+    "about": "Aerokle is KLE Tech's aeromodelling and autonomous drone design team, competing in SAE Aero Design, Boeing National Aeromodelling, and UAV challenges.",
+    "offline_test_info": "Offline written test on basic aerodynamics, mechanics, and embedded electronics followed by a workshop interview.",
+    "advantages": [
+      "Design airframes in CAD/CFD and fabricate carbon-fiber/balsa aircraft",
+      "Program flight controllers, Pixhawk autopilots, and telemetry systems",
+      "Live flight testing sessions on the university sports ground"
+    ],
+    "benefits": [
+      "Represent KLE Tech at IIT techfests and SAE national competitions",
+      "Deep hands-on mastery of robotics, avionics, and mechanical design",
+      "Access to the dedicated Aerokle fabrication lab and tools"
+    ],
+    "registration_link": ""
+  },
+  "Rocketry": {
+    "category": "Technical Clubs",
+    "tagline": "Pushing altitude limits with high-powered model rocketry, avionics, and payloads.",
+    "theme_primary": "#c2410c",
+    "theme_secondary": "#fb923c",
+    "theme_bg": "#fff7ed",
+    "banner_img": "images/rocketry.png",
+    "about": "The Rocketry Club engineers solid-propellant model rockets, dual-deployment recovery systems, custom flight computers, and atmospheric payloads.",
+    "offline_test_info": "Offline test covering physics, propulsion/CAD fundamentals, or embedded sensors followed by a personal interview.",
+    "advantages": [
+      "Simulate rocket trajectories using OpenRocket, ANSYS, and custom code",
+      "Build onboard flight computers, altimeters, and GPS recovery modules",
+      "Participate in national rocket launch competitions (IN-SPACe / ISRO events)"
+    ],
+    "benefits": [
+      "Rare aerospace and defense hardware engineering experience",
+      "Strong profile for core engineering, ISRO, DRDO, and MS applications",
+      "Hands-on composite manufacturing and telemetry testing"
+    ],
+    "registration_link": ""
+  },
+  "Motorsports": {
+    "category": "Technical Clubs",
+    "tagline": "Engineer, fabricate, and race custom ATVs, Formula, and Electric Vehicles.",
+    "theme_primary": "#dc2626",
+    "theme_secondary": "#f87171",
+    "theme_bg": "#fef2f2",
+    "banner_img": "images/motorsports.png",
+    "about": "KLE Tech Motorsports designs and fabricates off-road BAJA buggies, Formula-style race cars, and electric vehicles from scratch for national endurance races.",
+    "offline_test_info": "Offline technical test on automobile subsystems, CAD/strength of materials, or EV electronics plus workshop interview.",
+    "advantages": [
+      "Full vehicle design using SolidWorks/Onshape, ANSYS, and Adams Car",
+      "Hands-on welding, CNC machining, suspension tuning, and EV battery BMS",
+      " pit-crew experience at SAE BAJA and Formula Bharat tracks"
+    ],
+    "benefits": [
+      "Top recruitment preference from core automotive and EV companies",
+      "Learn real-world project budgeting, sponsorship, and team management",
+      "24/7 access to the Motorsports garage and fabrication bay"
+    ],
+    "registration_link": ""
+  },
+  "Higher Studies": {
+    "category": "Academic Clubs",
+    "tagline": "Your launchpad for GATE, GRE, CAT, GMAT, and top global master's programs.",
+    "theme_primary": "#1e40af",
+    "theme_secondary": "#3b82f6",
+    "theme_bg": "#eff6ff",
+    "banner_img": "images/higher-studies.png",
+    "about": "The Higher Studies Club guides students aiming for IITs, IIMs, and Ivy League / global universities through structured study circles, mock tests, and alumni mentorship.",
+    "offline_test_info": "Offline aptitude & quantitative reasoning diagnostic test followed by a goal-alignment interaction.",
+    "advantages": [
+      "Weekly mock tests and problem-solving circles for GATE, GRE, and CAT",
+      "SOP, LOR, and research profile reviews by alumni at top US/European universities",
+      " curated library of preparation materials and scholarship guides"
+    ],
+    "benefits": [
+      "Stay consistent with a peer group targeting 99+ percentiles",
+      "Direct 1-on-1 Q&A sessions with recent admits to IISc, IITs, IIMs, and CMU/ETH",
+      "Early guidance on research internships and paper publications"
+    ],
+    "registration_link": ""
+  },
+  "Make in BVB": {
+    "category": "Academic Clubs",
+    "tagline": "Turn bold ideas into hardware prototypes, startups, and market-ready products.",
+    "theme_primary": "#ca8a04",
+    "theme_secondary": "#facc15",
+    "theme_bg": "#fefce8",
+    "banner_img": "images/make-in-bvb.png",
+    "about": "Make in BVB fosters product design, rapid 3D prototyping, IoT innovation, and student entrepreneurship inside the campus maker ecosystem.",
+    "offline_test_info": "Offline product-ideation challenge and technical/maker skill interaction.",
+    "advantages": [
+      "Access to 3D printers, laser cutters, Arduino/ESP32 kits, and maker tools",
+      "Mentorship on patent filing, startup pitching, and product validation",
+      "Showcase prototypes at annual campus innovation expos"
+    ],
+    "benefits": [
+      "Seed funding and incubation pathways for promising student startups",
+      "Interdisciplinary teamwork across CS, Electronics, and Mechanical branches",
+      "Build tangible hardware-software products from day one"
+    ],
+    "registration_link": ""
+  },
+  "Kletech Media": {
+    "category": "Media & Communication",
+    "tagline": "The official lens and voice of KLE Tech—photography, filmmaking, and design.",
+    "theme_primary": "#d97706",
+    "theme_secondary": "#fbbf24",
+    "theme_bg": "#fffbeb",
+    "banner_img": "images/kletech-media.png",
+    "about": "Kletech Media is the official campus media house responsible for event photography, aftermovies, graphic design, drone cinematography, and social media storytelling.",
+    "offline_test_info": "Offline portfolio review and live campus photography/editing/design task.",
+    "advantages": [
+      "All-access media passes to every concert, fest, VIP visit, and sports tournament",
+      "Workshops on DSLR photography, Premiere Pro/DaVinci Resolve, and Figma/Photoshop",
+      "Produce official campus aftermovies watched by thousands of students"
+    ],
+    "benefits": [
+      "Build a professional creative portfolio while in college",
+      "Collaborate with every club and department across the university",
+      "Official Media House press badge and recognition certificate"
+    ],
+    "registration_link": ""
+  },
+  "Defence": {
+    "category": "Defence & National Service",
+    "tagline": "Discipline, physical endurance, SSB preparation, and service to the nation.",
+    "theme_primary": "#15803d",
+    "theme_secondary": "#22c55e",
+    "theme_bg": "#f0fdf4",
+    "banner_img": "images/defence.png",
+    "about": "The Defence Club prepares aspirants for careers in the Indian Armed Forces (CDS, AFCAT, NDA, SSB interviews) through physical training, group tasks, and officer interactions.",
+    "offline_test_info": "Offline physical fitness assessment and written general awareness / psychological screening test.",
+    "advantages": [
+      "Structured SSB interview prep: GTO tasks, PPDT, psychology tests, and mock interviews",
+      "Morning physical fitness, obstacle training, and leadership drills",
+      "Guest lectures by serving and retired Armed Forces officers"
+    ],
+    "benefits": [
+      "Develop officer-like qualities (OLQs), discipline, and mental toughness",
+      "Focused preparation for CDS, AFCAT, and technical defence entries (UES/TGC)",
+      "Lead Republic Day and Independence Day ceremonial events on campus"
+    ],
+    "registration_link": ""
+  }
+}

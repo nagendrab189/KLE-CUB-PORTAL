@@ -1,0 +1,26 @@
+[
+  {
+    "admin_name": "shridhar",
+    "usn": "01FE25BCSV013",
+    "email": "01fe25bcsv013@kletech.ac.in",
+    "club_name": "Code Club",
+    "password": "1234",
+    "created_at": "2026-11-15T12:27:25.041Z"
+  },
+  {
+    "admin_name": "rgdrf",
+    "usn": "01FE25BCS252",
+    "email": "nagu@kletech.ac.in",
+    "club_name": "Music Club",
+    "password": "1234",
+    "created_at": "2026-12-20T17:58:36.744Z"
+  },
+  {
+    "admin_name": "fcsaF",
+    "usn": "01FE25BCS052",
+    "email": "waf@kletech.ac.in",
+    "club_name": "Dance Club",
+    "password": "1234",
+    "created_at": "2026-12-20T18:30:58.691Z"
+  }
+]
